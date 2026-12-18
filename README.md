@@ -124,4 +124,4 @@ A decision-analysis model that compares three options, **Repair**, **Replace**, 
 
 **[Diaa Maher]**
 Data Analysis Course Project
-[LinkedIn](www.linkedin.com/in/diaa-maher-1a0430235)  
+[LinkedIn](https://www.linkedin.com/in/diaa-maher-1a0430235)  
